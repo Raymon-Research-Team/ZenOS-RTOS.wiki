@@ -1,4 +1,4 @@
-![Logo ZenOS](https://github.com/rahmanh22/ZenOS/blob/main/ZenOS_logo.svg)
+![Logo ZenOS](https://github.com/Raymon-Research-Team/ZenOS/blob/main/docs/ZenOS_logo.svg)
 # ZenOS RTOS — Complete API Tutorial & Cookbook
 
 **Version:** 1.0.0 | **Platform:** ARM Cortex-M (STM32) | **Language:** C++11 / C
